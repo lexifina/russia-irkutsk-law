@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:13:37Z",
+ "generated": "2026-12-04T06:13:58Z",
  "latest": {
   "pravo-irkutsk|russia/irkutsk/acts": {
    "attempt": 1,
@@ -12,26 +12,42 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1639,
+    "checked": 1650,
     "current": 1639,
     "gone": 0,
     "held": 1639,
     "newest_in_repo": "2026-11-30",
-    "pending": 0,
+    "pending": 11,
     "repo": 1639,
-    "source_in_scope": 1639
+    "source_in_scope": 1650
    },
-   "check_id": "ru-pravo-irkutsk-20261203T052331Z",
-   "commits": null,
+   "check_id": "ru-pravo-irkutsk-20261204T052230Z",
+   "commits": {
+    "count": 2,
+    "from": "489a9aacdbe504a52d9d7986a80b9d72cf4bbd5e",
+    "to": "41a25b10012f5346bd7eedd67bc040aabe20bdf8"
+   },
    "corpus": "russia/irkutsk/acts",
    "error": null,
-   "finished": "2026-12-03T05:24:13Z",
+   "finished": "2026-12-04T05:23:27Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region38: 1639 law-type documents listed (every page read); 1639 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region38: 1650 law-type documents listed (every page read); 1639 held here; 11 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "3800202612030005",
+     "3800202612030006",
+     "3800202612030007",
+     "3800202612030008",
+     "3800202612030009",
+     "3800202612030010",
+     "3800202612030011",
+     "3800202612030013",
+     "3800202612030014",
+     "3800202612030015",
+     "3800202612030016"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +55,38 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "3800202612030005",
+     "3800202612030006",
+     "3800202612030007",
+     "3800202612030008",
+     "3800202612030009",
+     "3800202612030010",
+     "3800202612030011",
+     "3800202612030013",
+     "3800202612030014",
+     "3800202612030015",
+     "3800202612030016"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1639 law-type documents in block region38; newest published 2026-11-30",
+   "snapshot": "1650 law-type documents in block region38; newest published 2026-12-03",
    "source": "pravo-irkutsk",
-   "started": "2026-12-03T05:23:31Z",
+   "started": "2026-12-04T05:22:30Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261204-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +95,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 433,
+    "versions_checked": 434,
     "versions_differ": 0
    }
   }

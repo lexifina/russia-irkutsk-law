@@ -1,6 +1,6 @@
 # Irkutsk Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 30 versions, from 2026-02-05 (latest in force: 2026-12-03) · <http://publication.pravo.gov.ru/documents/block/region38>
+Законы 2026 · 31 versions, from 2026-02-05 (latest in force: 2026-12-07) · <http://publication.pravo.gov.ru/documents/block/region38>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -15,10 +15,16 @@
 | Закон № 105-ОЗ | [105-oz.md](105-oz.md) | 1 | 2026-12-03 |
 | Закон № 106-ОЗ | [106-oz.md](106-oz.md) | 1 | 2026-12-03 |
 | Закон № 107-ОЗ | [107-oz.md](107-oz.md) | 1 | 2026-12-03 |
+| Закон № 108-ОЗ | [108-oz.md](108-oz.md) | 1 | 2026-12-07 |
 | Закон № 109-ОЗ | [109-oz.md](109-oz.md) | 1 | 2026-12-03 |
 | Закон № 11-ОЗ | [11-oz.md](11-oz.md) | 1 | 2026-03-03 |
 | Закон № 110-ОЗ | [110-oz.md](110-oz.md) | 1 | 2026-12-03 |
 | Закон № 111-ОЗ | [111-oz.md](111-oz.md) | 1 | 2026-12-03 |
+| Закон № 112-ОЗ | [112-oz.md](112-oz.md) | 1 | 2026-12-07 |
+| Закон № 113-ОЗ | [113-oz.md](113-oz.md) | 1 | 2026-12-07 |
+| Закон № 114-ОЗ | [114-oz.md](114-oz.md) | 1 | 2026-12-07 |
+| Закон № 115-ОЗ | [115-oz.md](115-oz.md) | 1 | 2026-12-07 |
+| Закон № 116-ОЗ | [116-oz.md](116-oz.md) | 1 | 2026-12-07 |
 | Закон № 12-ОЗ | [12-oz.md](12-oz.md) | 1 | 2026-03-03 |
 | Закон № 13-ОЗ | [13-oz.md](13-oz.md) | 1 | 2026-03-03 |
 | Закон № 14-ОЗ | [14-oz.md](14-oz.md) | 1 | 2026-03-03 |

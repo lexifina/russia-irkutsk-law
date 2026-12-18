@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-17T15:08:26Z",
+ "generated": "2026-12-18T23:41:54Z",
  "latest": {
   "pravo-irkutsk|russia/irkutsk/acts": {
-   "attempt": 8,
+   "attempt": 5,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-irkutsk-20261217T150437Z",
+   "check_id": "ru-pravo-irkutsk-20261218T120437Z",
    "commits": null,
    "corpus": "russia/irkutsk/acts",
    "error": "RuntimeError: russia-irkutsk-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-17T15:04:39Z",
+   "finished": "2026-12-18T12:04:40Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-irkutsk",
-   "started": "2026-12-17T15:04:37Z",
+   "started": "2026-12-18T12:04:37Z",
    "unexplained": 0,
    "verify": null
   }
